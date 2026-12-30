@@ -1,0 +1,11 @@
+,value
+days with any stockout in trading hours (6-22h),0.4427
+days fully out of stock in trading hours,0.0404
+share of trading hours out of stock,0.1988
+"observed sales (history, normalised units)",4493660.7870
+reconstructed demand (history),5605500.0000
+demand uplift overall,0.2474
+demand uplift on stockout days,0.5352
+days rebuilt from recent level (in-stock share < 0.3),0.0760
+mean sales: stockout days / in-stock days (raw),1.0558
+mean demand: stockout days / in-stock days (corrected),1.6110

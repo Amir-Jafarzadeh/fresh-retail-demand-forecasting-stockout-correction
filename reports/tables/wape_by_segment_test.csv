@@ -1,0 +1,6 @@
+model,holiday days,non-holiday days,non-promo days,promo days
+LSTM,0.309635,0.307958,0.314690,0.293810
+Linear Regression,0.322079,0.329343,0.336036,0.305436
+Random Forest,0.310810,0.300612,0.303586,0.304783
+Seasonal naive,0.430066,0.428441,0.436017,0.412229
+XGBoost,0.286862,0.290714,0.288202,0.292440

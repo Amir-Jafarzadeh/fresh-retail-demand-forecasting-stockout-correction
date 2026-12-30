@@ -1,0 +1,10 @@
+check,value
+rows,4850000
+series (store x product),50000
+days,97
+"duplicate rows (same store, product and day)",0
+missing rows (series x days - rows),0
+empty values,0
+negative sales,0
+rows where hourly sales do not add up to daily sales,0
+rows where my stockout hours differ from the dataset,0

@@ -1,0 +1,7 @@
+model,trained on,overstock,demand met,"overstock, all days (est. demand)","demand met, all days (est. demand)"
+Seasonal naive,raw sales,0.190707,0.801616,0.118642,0.709821
+Seasonal naive,reconstructed demand,0.302079,0.873108,0.204280,0.804988
+Linear Regression,raw sales,0.104226,0.793390,0.060959,0.703904
+Linear Regression,reconstructed demand,0.197292,0.870318,0.124851,0.800586
+XGBoost,raw sales,0.116747,0.825311,0.068173,0.733712
+XGBoost,reconstructed demand,0.185549,0.896092,0.118624,0.824708

@@ -1,0 +1,5 @@
+scope,fold,model,WAPE,MAPE,R2,MAE,RMSE,Bias
+"full panel (50,000)",val,28-day item average,0.363742,0.550666,0.833759,0.429295,0.748061,-0.120531
+"sample (2,000)",val,28-day item average,0.352710,0.531921,0.850424,0.423517,0.738478,-0.133879
+"full panel (50,000)",test,28-day item average,0.355940,0.568923,0.857160,0.440340,0.803485,-0.110335
+"sample (2,000)",test,28-day item average,0.356843,0.570733,0.849597,0.447798,0.866343,-0.120859

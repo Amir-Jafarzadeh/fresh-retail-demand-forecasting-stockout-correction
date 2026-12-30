@@ -1,0 +1,7 @@
+model,trained on,WAPE in-stock days,R2 in-stock days,MAE in-stock days,RMSE in-stock days,Bias in-stock days,WAPE all days vs sales,Bias all days vs sales,WAPE all days vs reconstructed demand,Bias all days vs reconstructed demand
+Seasonal naive,raw sales,0.389090,0.859140,0.481350,0.797899,-0.007677,0.418314,0.002773,0.408821,-0.171537
+Seasonal naive,reconstructed demand,0.428971,0.853463,0.530687,0.813818,0.175187,0.480033,0.221619,0.399291,0.009268
+Linear Regression,raw sales,0.310836,0.903430,0.384541,0.660655,-0.102383,0.341068,-0.074209,0.357056,-0.235137
+Linear Regression,reconstructed demand,0.326973,0.910584,0.404503,0.635712,0.067610,0.368888,0.120150,0.324265,-0.074563
+XGBoost,raw sales,0.291436,0.910663,0.360540,0.635434,-0.057941,0.319603,-0.029399,0.334461,-0.198116
+XGBoost,reconstructed demand,0.289457,0.932114,0.358092,0.553917,0.081641,0.342403,0.141810,0.293916,-0.056668

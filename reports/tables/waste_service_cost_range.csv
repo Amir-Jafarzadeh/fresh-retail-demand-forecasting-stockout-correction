@@ -1,0 +1,8 @@
+week,model,cheapest from,cheapest to
+val,XGBoost,0.50,1.50
+val,Random Forest,1.50,8.08
+val,LSTM,0.00,0.50
+val,Theta,8.08,inf
+test,XGBoost,0.64,2.30
+test,Random Forest,2.30,inf
+test,LSTM,0.00,0.64

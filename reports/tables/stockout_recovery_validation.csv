@@ -1,0 +1,5 @@
+stockout pattern,days,censored WAPE,censored bias,recovered WAPE,recovered bias,share of hidden demand recovered
+all,300000,0.4187,-0.4187,0.2234,-0.0018,0.9957
+1-4 h out,92483,0.1268,-0.1268,0.0993,-0.0060,0.9524
+5-10 h out,137257,0.4004,-0.4004,0.2394,-0.0204,0.9492
+11-16 h out,70260,0.8431,-0.8431,0.3572,0.0401,1.0476
